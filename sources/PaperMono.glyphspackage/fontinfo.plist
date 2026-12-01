@@ -953,7 +953,7 @@ value = (
 );
 }
 );
-date = "2026-11-07 00:06:27 +0000";
+date = "2026-12-01 23:30:42 +0000";
 familyName = "Paper Mono";
 featurePrefixes = (
 {
@@ -4779,5 +4779,5 @@ O,
 };
 };
 versionMajor = 1;
-versionMinor = 0;
+versionMinor = 100;
 }
