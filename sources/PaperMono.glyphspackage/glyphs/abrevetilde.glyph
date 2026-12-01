@@ -8,7 +8,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (16,10);
+pos = (16,0);
 ref = brevecomb_tildecomb;
 }
 );
@@ -21,7 +21,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (11,-4);
+pos = (11,0);
 ref = brevecomb_tildecomb;
 }
 );
@@ -34,7 +34,7 @@ shapes = (
 ref = a;
 },
 {
-pos = (-5,-23);
+pos = (-5,0);
 ref = brevecomb_tildecomb;
 }
 );

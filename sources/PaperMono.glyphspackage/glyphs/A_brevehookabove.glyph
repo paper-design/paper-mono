@@ -11,7 +11,7 @@ ref = A;
 ref = brevecomb.case;
 },
 {
-pos = (0,150);
+pos = (0,132);
 ref = hookabovecomb.case;
 }
 );
@@ -27,7 +27,7 @@ ref = A;
 ref = brevecomb.case;
 },
 {
-pos = (0,160);
+pos = (0,146);
 ref = hookabovecomb.case;
 }
 );
@@ -43,7 +43,7 @@ ref = A;
 ref = brevecomb.case;
 },
 {
-pos = (0,170);
+pos = (0,158);
 ref = hookabovecomb.case;
 }
 );

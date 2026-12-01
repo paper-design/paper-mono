@@ -3,45 +3,78 @@ color = 8;
 glyphname = brevecomb_hookabovecomb;
 layers = (
 {
+anchors = (
+{
+name = _top;
+pos = (303,509);
+},
+{
+name = top;
+pos = (303,855);
+}
+);
 layerId = "742FEEFA-C05E-41BB-8475-8B252540AEF7";
 shapes = (
 {
 alignment = -1;
-pos = (0,-211);
+pos = (0,-170);
 ref = brevecomb.case;
 },
 {
-pos = (0,-61);
+alignment = -1;
+pos = (0,-41);
 ref = hookabovecomb.case;
 }
 );
 width = 606;
 },
 {
+anchors = (
+{
+name = _top;
+pos = (303,509);
+},
+{
+name = top;
+pos = (303,872);
+}
+);
 layerId = "2B4B7FDD-7E66-4143-AA8B-CAF759C636CA";
 shapes = (
 {
 alignment = -1;
-pos = (0,-197);
+pos = (0,-176);
 ref = brevecomb.case;
 },
 {
-pos = (0,-37);
+alignment = -1;
+pos = (0,-32);
 ref = hookabovecomb.case;
 }
 );
 width = 606;
 },
 {
+anchors = (
+{
+name = _top;
+pos = (303,509);
+},
+{
+name = top;
+pos = (303,885);
+}
+);
 layerId = m003;
 shapes = (
 {
 alignment = -1;
-pos = (0,-178);
+pos = (0,-182);
 ref = brevecomb.case;
 },
 {
-pos = (0,-8);
+alignment = -1;
+pos = (0,-23);
 ref = hookabovecomb.case;
 }
 );
